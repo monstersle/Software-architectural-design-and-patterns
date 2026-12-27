@@ -1,0 +1,9 @@
+
+Iteration= 1 ::Time= 7291900 nanosegundos
+Iteration= 2 ::Time= 932700 nanosegundos
+Iteration= 3 ::Time= 1942400 nanosegundos
+Iteration= 4 ::Time= 2137900 nanosegundos
+Iteration= 1 ::Time= 3647400 nanosegundos
+Iteration= 2 ::Time= 1415800 nanosegundos
+Iteration= 3 ::Time= 671500 nanosegundos
+Iteration= 4 ::Time= 1392800 nanosegundos
